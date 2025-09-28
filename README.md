@@ -22,7 +22,7 @@
 
 <br />
 
-- 💻 4+ Years Experience in Development
+- 💻 3+ Years Experience in Development
 - 👨‍💻 I like to write code
 - 📚 I am constantly learning new things
 - 🏕️ I love camping 
