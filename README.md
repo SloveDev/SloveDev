@@ -14,7 +14,7 @@
 
 <br />
 
-<img style="width:100%" src="https://github.com/SloveDev/IT-MY-GITHUB/blob/main/assets/preview.jpeg">
+<img style="width:100%" src="https://github.com/SloveDev/SloveDev/blob/main/assets/preview.jpeg">
 
 <br />
 
