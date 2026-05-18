@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=IT-MY-GITHUB&color=blue" alt="Profile Views" style="height: 25px; vertical-align: middle;"/>
+  <img src="https://komarev.com/ghpvc/?username=SloveDev&color=blue" alt="Profile Views" style="height: 25px; vertical-align: middle;"/>
   <img src="https://img.shields.io/badge/Learning-JavaScript%20%26%20VueJS-yellow" alt="Learning" style="height: 25px; vertical-align: middle;"/>
   <img src="https://img.shields.io/badge/Job_Status-Actively_Seeking-brightgreen" alt="Job Status" style="height: 25px; vertical-align: middle;"/>
 </p>
@@ -14,7 +14,7 @@
 
 <br />
 
-<img style="width:100%" src="https://github.com/IT-MY-GITHUB/IT-MY-GITHUB/blob/main/assets/preview.jpeg">
+<img style="width:100%" src="https://github.com/SloveDev/IT-MY-GITHUB/blob/main/assets/preview.jpeg">
 
 <br />
 
@@ -35,12 +35,12 @@
 
 <br />
 
-[<img align="left" alt="IT-MY-GITHUB | Gmail" src="https://img.shields.io/badge/Gmail-%23EA4335?style=for-the-badge&logo=Gmail&logoColor=white" />][gmail]
-[<img align="left" alt="IT-MY-GITHUB | Telegram" src="https://img.shields.io/static/v1?style=for-the-badge&message=Telegram&color=26A5E4&logo=Telegram&logoColor=FFFFFF&label=" />][telegram]
-[<img align="left" alt="IT-MY-GITHUB | Discord" src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" />][discord]
-[<img align="left" alt="IT-MY-GITHUB | LinkedIn" src="https://img.shields.io/badge/linkedin-0077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />][linkedin]
-[<img align="left" alt="IT-MY-GITHUB | Skype" src="https://img.shields.io/static/v1?style=for-the-badge&message=Skype&color=00AFF0&logo=Skype&logoColor=FFFFFF&label=" />][skype]
-[<img align="left" alt="IT-MY-GITHUB | Instagram" src="https://img.shields.io/badge/instagram-E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" />][instagram]
+[<img align="left" alt="SloveDev | Gmail" src="https://img.shields.io/badge/Gmail-%23EA4335?style=for-the-badge&logo=Gmail&logoColor=white" />][gmail]
+[<img align="left" alt="SloveDev | Telegram" src="https://img.shields.io/static/v1?style=for-the-badge&message=Telegram&color=26A5E4&logo=Telegram&logoColor=FFFFFF&label=" />][telegram]
+[<img align="left" alt="SloveDev | Discord" src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" />][discord]
+[<img align="left" alt="SloveDev | LinkedIn" src="https://img.shields.io/badge/linkedin-0077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />][linkedin]
+[<img align="left" alt="SloveDev | Skype" src="https://img.shields.io/static/v1?style=for-the-badge&message=Skype&color=00AFF0&logo=Skype&logoColor=FFFFFF&label=" />][skype]
+[<img align="left" alt="SloveDev | Instagram" src="https://img.shields.io/badge/instagram-E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" />][instagram]
 
 <br />
 
@@ -111,13 +111,13 @@
 <br />
 
 <div>
-  <img align="center" src="https://github-readme-streak-stats-eight.vercel.app/?user=IT-MY-GITHUB&theme=radical" width="51%" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=IT-MY-GITHUB&layout=compact&show_icons=true&theme=radical" alt="IT-MY-GITHUB github-readme-stats" width="48%" />
+  <img align="center" src="https://github-readme-streak-stats-eight.vercel.app/?user=SloveDev&theme=radical" width="51%" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=SloveDev&layout=compact&show_icons=true&theme=radical" alt="SloveDev github-readme-stats" width="48%" />
 </div>
 <br />
 <div>
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IT-MY-GITHUB&layout=compact&theme=radical" alt="IT-MY-GITHUB github readme top-langs" width="39%" />
-  <img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=IT-MY-GITHUB&theme=radical" alt="IT-MY-GITHUB github readme activity graph" width="60%" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SloveDev&layout=compact&theme=radical" alt="SloveDev github readme top-langs" width="39%" />
+  <img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=SloveDev&theme=radical" alt="SloveDev github readme activity graph" width="60%" />
 </div>
 
 ---
@@ -130,7 +130,7 @@
 
 <div align="center" style="display: flex; align-items: center; justify-content: center;">
   
-   ![trophy](https://github-profile-trophy.vercel.app/?username=IT-MY-GITHUB&theme=onedark) 
+   ![trophy](https://github-profile-trophy.vercel.app/?username=SloveDev&theme=onedark) 
    
 </div>
 
