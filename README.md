@@ -1,6 +1,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=SloveDev&color=blue" alt="Profile Views" style="height: 25px; vertical-align: middle;"/>
-  <img src="https://img.shields.io/badge/Learning-JavaScript%20%26%20VueJS-yellow" alt="Learning" style="height: 25px; vertical-align: middle;"/>
+  <img src="https://img.shields.io/badge/Learning-JS%20%26%20TS%20%26%20VueJS%20%26%20Svelte-yellow" alt="Learning" style="height: 25px; vertical-align: middle;"/>
   <img src="https://img.shields.io/badge/Job_Status-Actively_Seeking-brightgreen" alt="Job Status" style="height: 25px; vertical-align: middle;"/>
 </p>
 
