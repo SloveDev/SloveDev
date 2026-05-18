@@ -112,7 +112,8 @@
 
 <div>
   <img align="center" src="https://github-readme-streak-stats-eight.vercel.app/?user=SloveDev&theme=radical" width="51%" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=SloveDev&layout=compact&show_icons=true&theme=radical" alt="SloveDev github-readme-stats" width="48%" />
+  <!-- <img align="center" src="https://github-readme-stats.vercel.app/api?username=SloveDev&layout=compact&show_icons=true&theme=radical" alt="SloveDev github-readme-stats" width="48%" /> -->
+  [![SloveDev GitHub stats](https://github-readme-stats.vercel.app/api?username=SloveDev&layout=compact&show_icons=true&theme=radical)](https://github.com/SloveDev/github-readme-stats)
 </div>
 <br />
 <div>
