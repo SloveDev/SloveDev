@@ -1,6 +1,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=SloveDev&color=blue" alt="Profile Views" style="height: 25px; vertical-align: middle;"/>
-  <img src="https://img.shields.io/badge/Learning-JS/TS%20%26%20VueJS/Svelte-yellow" alt="Learning" style="height: 25px; vertical-align: middle;"/>
+  <img src="https://img.shields.io/badge/Learning-JS/TS%20%26%20Vue/Svelte-yellow" alt="Learning" style="height: 25px; vertical-align: middle;"/>
   <img src="https://img.shields.io/badge/Job_Status-Actively_Seeking-brightgreen" alt="Job Status" style="height: 25px; vertical-align: middle;"/>
 </p>
 
@@ -8,7 +8,7 @@
 
 <div align="center" style="padding: 20px 0;">
   
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&pause=1000&color=6BD9FA1A&background=1F2229&center=true&vCenter=true&width=700&height=80&lines=Welcome+to+my+GitHub+profile!;I'm+Oleg+-+Front-end+developer;+>3+years+of+experience+in+development)](https://git.io/typing-svg)
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&pause=1000&color=6BD9FA1A&background=1F2229&center=true&vCenter=true&width=700&height=80&lines=Welcome+to+my+GitHub+profile!;I'm+Oleg+-+Full-stack+developer;+>4+years+of+experience+in+development)](https://git.io/typing-svg)
 
 </div>
 
