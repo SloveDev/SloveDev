@@ -22,7 +22,7 @@
 
 <br />
 
-- 💻 3+ Years Experience in Development
+- 💻 4+ Years Experience in Development
 - 👨‍💻 I like to write code
 - 📚 I am constantly learning new things
 - 🏕️ I love camping 
@@ -75,6 +75,7 @@
 <img alt="sqlite" src="https://img.shields.io/static/v1?style=for-the-badge&message=SQLite&color=003B57&logo=SQLite&logoColor=FFFFFF&label=" />&nbsp;
 <img alt="sequelize" src="https://img.shields.io/static/v1?style=for-the-badge&message=Sequelize&color=222222&logo=Sequelize&logoColor=52B0E7&label=" />&nbsp;
 <img alt="mongoose" src="https://img.shields.io/static/v1?style=for-the-badge&message=Mongoose&color=green&logo=Mongoose&logoColor=green&label=" />&nbsp;
+<img alt="Redis" src="https://img.shields.io/badge/Redis-1?logo=redis&logoColor=red" />&nbsp;
 <img alt="strapi" src="https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white" />&nbsp;
 <img alt="telegram api" src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />&nbsp;
 <img alt="eslint" src="https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white" />&nbsp;
