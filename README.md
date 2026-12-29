@@ -59,27 +59,30 @@
 <img alt="sass" src="https://img.shields.io/badge/sass-CF649A.svg?&style=for-the-badge&logo=sass&logoColor=fff" />&nbsp;
 <img alt="ejs" src="https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black" />&nbsp;
 <img alt="javascript" src="https://img.shields.io/badge/javascript-F7DF1E.svg?&style=for-the-badge&logo=javascript&logoColor=fff" />&nbsp;
+<img alt="typescript" src="https://img.shields.io/badge/TypeScript-black?style=for-the-badge&logo=typescript" />&nbsp;
 <img alt="vue" src="https://img.shields.io/static/v1?style=for-the-badge&message=Vue.js&color=222222&logo=Vue.js&logoColor=4FC08D&label=" />&nbsp;
 <img alt="sveltekit" src="https://img.shields.io/badge/sveltekit-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white" />&nbsp;
-<img alt="tailwindCSS" src="https://img.shields.io/static/v1?style=for-the-badge&message=Tailwind+CSS&color=222222&logo=Tailwind+CSS&logoColor=06B6D4&label=" />&nbsp;
-<img alt="vuetify" src="https://img.shields.io/static/v1?style=for-the-badge&message=Vuetify&color=000000&logo=Vuetify&logoColor=FFFFFF&label=" />&nbsp;
 <img alt="vite" src="https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" />&nbsp;
-<img alt="bootstrap" src="https://img.shields.io/badge/bootstrap-7610F7.svg?&style=for-the-badge&logo=bootstrap&logoColor=fff" />&nbsp;
-<img alt="gulp" src="https://img.shields.io/static/v1?style=for-the-badge&message=gulp&color=CF4647&logo=gulp&logoColor=FFFFFF&label=" />&nbsp;
-<img alt="bem" src="https://img.shields.io/static/v1?style=for-the-badge&message=BEM&color=000000&logo=BEM&logoColor=FFFFFF&label=" />&nbsp;
-<img alt="bun" src="https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white" />&nbsp;
 <img alt="node.js" src="https://img.shields.io/badge/node.js-90C53F.svg?&style=for-the-badge&logo=node.js&logoColor=fff" />&nbsp;
+<img alt="bun" src="https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white" />&nbsp;
+<img alt="docker" src="https://img.shields.io/badge/Docker-black?style=for-the-badge&logo=docker" />&nbsp;
 <img alt="express.js" src="https://img.shields.io/static/v1?style=for-the-badge&message=Express&color=000000&logo=Express&logoColor=FFFFFF&label=" />&nbsp;
 <img alt="mongodb" src="https://img.shields.io/badge/mongodb-26A944.svg?&style=for-the-badge&logo=mongodb&logoColor=fff" />&nbsp;
 <img alt="mysql" src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" />&nbsp;
 <img alt="sqlite" src="https://img.shields.io/static/v1?style=for-the-badge&message=SQLite&color=003B57&logo=SQLite&logoColor=FFFFFF&label=" />&nbsp;
 <img alt="sequelize" src="https://img.shields.io/static/v1?style=for-the-badge&message=Sequelize&color=222222&logo=Sequelize&logoColor=52B0E7&label=" />&nbsp;
 <img alt="mongoose" src="https://img.shields.io/static/v1?style=for-the-badge&message=Mongoose&color=green&logo=Mongoose&logoColor=green&label=" />&nbsp;
-<img alt="Redis" src="https://img.shields.io/badge/Redis-1?logo=redis&logoColor=red" />&nbsp;
+<img alt="redis" src="https://img.shields.io/badge/Redis-grey?style=for-the-badge&logo=redis" />&nbsp;
 <img alt="strapi" src="https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white" />&nbsp;
+<img alt="tailwindCSS" src="https://img.shields.io/static/v1?style=for-the-badge&message=Tailwind+CSS&color=222222&logo=Tailwind+CSS&logoColor=06B6D4&label=" />&nbsp;
+<img alt="vuetify" src="https://img.shields.io/static/v1?style=for-the-badge&message=Vuetify&color=000000&logo=Vuetify&logoColor=FFFFFF&label=" />&nbsp;
+<img alt="bootstrap" src="https://img.shields.io/badge/bootstrap-7610F7.svg?&style=for-the-badge&logo=bootstrap&logoColor=fff" />&nbsp;
+<img alt="gulp" src="https://img.shields.io/static/v1?style=for-the-badge&message=gulp&color=CF4647&logo=gulp&logoColor=FFFFFF&label=" />&nbsp;
+<img alt="bem" src="https://img.shields.io/static/v1?style=for-the-badge&message=BEM&color=000000&logo=BEM&logoColor=FFFFFF&label=" />&nbsp;
 <img alt="telegram api" src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />&nbsp;
 <img alt="eslint" src="https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white" />&nbsp;
 <img alt="prettier" src="https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black" />&nbsp;
+<img alt="claude" src="https://img.shields.io/badge/Claude-black?style=for-the-badge&logo=claude" />&nbsp;
 
 ---
 
